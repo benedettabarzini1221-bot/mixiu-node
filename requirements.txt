@@ -1,0 +1,2 @@
+# No third-party dependencies — standard library only.
+# This file exists so the platform detects a Python app.
